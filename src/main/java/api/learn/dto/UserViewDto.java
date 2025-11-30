@@ -10,6 +10,10 @@ public class UserViewDto {
 
     @JsonProperty("userName")
     private String userName;
+
     @JsonProperty("password")
     private String password;
+
+    @JsonProperty("userId")
+    private String userId;
 }
